@@ -1,0 +1,13 @@
+{
+  "version": "0.2.8",
+  "name": "Forma Live 0.2.8 for Mac",
+  "url": "https://github.com/uggy-ug/forma-live-releases/releases/download/v0.2.8/FormaLive-0.2.8.dmg",
+  "sha256": "adf4b19604a7b18f8ff4daa5704b1bc1971821a46ce55a72371816a15001ed9c",
+  "minimumSystemVersion": "14.0",
+  "releaseNotesUrl": "https://github.com/uggy-ug/forma-live-releases/releases/tag/v0.2.8",
+  "publishedAt": "2026-12-18",
+  "prerelease": false,
+  "notarized": true,
+  "architecture": "arm64",
+  "build": 30
+}
